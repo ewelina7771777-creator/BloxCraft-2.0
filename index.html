@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>BlockWorld</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="underwater"></div>
+<div id="crosshair"></div>
+<div id="hud"></div>
+<div id="blockname"></div>
+<div id="hotbar"></div>
+
+<div id="touch">
+  <div id="stick"></div>
+  <div class="tbtn" id="btnJump">⬆</div>
+  <div class="tbtn" id="btnBreak">⛏</div>
+  <div class="tbtn" id="btnPlace">▣</div>
+  <div class="tbtn" id="btnFly">✈</div>
+</div>
+
+<div id="menu">
+  <div class="panel">
+    <h1>BlockWorld</h1>
+    <p class="sub">Кубічний 3D-світ: копай, будуй, досліджуй</p>
+
+    <label>Зерно світу
+      <input id="seed" type="text" value="blockworld" maxlength="30">
+    </label>
+    <label>Дальність прорисовки
+      <select id="rd">
+        <option value="3">Мала (3)</option>
+        <option value="4">4</option>
+        <option value="6" selected>Середня (6)</option>
+        <option value="8">Велика (8)</option>
+        <option value="10">Дуже велика (10)</option>
+      </select>
+    </label>
+
+    <button id="play">Грати</button>
+    <button id="reset" class="secondary">Скинути збережений світ</button>
+    <p id="err"></p>
+
+    <div class="help">
+      <b>Керування (ПК)</b><br>
+      WASD — ходьба · Пробіл — стрибок (двічі — політ) · Shift — біг<br>
+      Ліва кнопка миші — ламати · Права — ставити · Колесо / 1-9 — вибір блока<br>
+      Середня кнопка — взяти блок · F — політ · F3 — інфо · Esc — пауза<br>
+      <b>Телефон:</b> лівий край — джойстик, правий — огляд, кнопки справа
+    </div>
+  </div>
+</div>
+
+<script src="math.js"></script>
+<script src="textures.js"></script>
+<script src="world.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
